@@ -1,8 +1,8 @@
-## DeviceAtlas Cloud C / HOWTO
+# DeviceAtlas Cloud C / HOWTO
 
 Once you have installed all the dependencies, you can just type cmake . && make which will build the library itself and the examples. The CMake process will eventually detect if libmemcached is installed.
 
-# Examples
+## Examples
 
 There are couple of configurations provided which use each a different cache provider. Eventually, you can set it to "mock" which means no caching but it'll always a request call to the Cloudservice, hence increasing your hits quota ...
 
